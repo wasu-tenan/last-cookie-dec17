@@ -12,6 +12,8 @@ from pathlib import Path
 # safety duty, with Blitzen as the named authority who ordered it.
 # Santa's landing gives a deadline, and the deadpan "You're welcome"
 # lands the twist: the eater saved Christmas, not stole a snack.
+# Revision: kept at 108 chars, inside the 120 gate with margin,
+# so the byte tie-break stays competitive.
 ENTRY = "Blitzen texted me: 'test the last cookie for poison before Santa lands.' I did. You're welcome, it was safe."
 
 
